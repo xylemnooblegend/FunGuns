@@ -5,7 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: rm -rf src && unzip src.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
